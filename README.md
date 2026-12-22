@@ -1,6 +1,6 @@
 # A-Parser
 
-**High-performance self-hosted web scraping, search, and data extraction platform** with **110+ built-in scrapers**, native **MCP v2** for AI agents, **REST API v2**, CLI, n8n node, and official SDKs in 9 languages — running on your own infrastructure with zero per-call cloud scraping fees.
+**High-performance self-hosted web scraping, search, and data extraction platform** with **150+ built-in scrapers**, native **MCP v2** for AI agents, **REST API v2**, CLI, n8n node, and official SDKs in 9 languages — running on your own infrastructure with zero per-call cloud scraping fees.
 
 [Website](https://a-parser.com/en/) · [Documentation](https://a-parser.com/docs/en) · [API v2](https://a-parser.com/docs/en/api/overview) · [MCP v2](https://a-parser.com/docs/en/api/mcp) · [Live Scraper Status](https://status.a-parser.com/)
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | [`a-parser/skills`](https://github.com/a-parser/skills) | Official **Agent Skills** catalog (`npx skills add a-parser/skills`) for Claude Code, Cursor, Codex, and compatible agents — web search, clean-text scraping, native Reddit, multi-engine AI comparison, and deep research over MCP v2 |
 | [`a-parser/mcp-server`](https://github.com/a-parser/mcp-server) | Official **MCP (Model Context Protocol)** stdio-to-HTTP bridge (`@a-parser/mcp-server`, 41 tools) for A-Parser's built-in `/mcp` endpoint |
-| [`a-parser/n8n-nodes-a-parser`](https://github.com/a-parser/n8n-nodes-a-parser) | Official **n8n Community Node** to automate 110+ scrapers in visual workflows |
+| [`a-parser/n8n-nodes-a-parser`](https://github.com/a-parser/n8n-nodes-a-parser) | Official **n8n Community Node** to automate 150+ scrapers in visual workflows |
 | [`a-parser/cli`](https://github.com/a-parser/cli) | Official **Command-Line Interface** for A-Parser API v2 |
 | [`a-parser/api-spec`](https://github.com/a-parser/api-spec) | Official **OpenAPI 3.1 specification** and Postman collection for API v2 |
 
